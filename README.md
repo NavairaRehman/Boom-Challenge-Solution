@@ -1,7 +1,10 @@
 # Boom: Trajectory Unknown Challenge Solution (By GeMorph)
 
+Note: the competition submission file is generated at [forward_prediction/model_artifacts/predictions.csv](forward_prediction/model_artifacts/predictions.csv).
+
 
 ## Overview
+
 
 The challenge has two parts: 
 - **Forward prediction**: Mandatory for your submission to be accepted; build a physics-based, data-driven predictive model to predict ejecta outcomes given impact scenarios.
